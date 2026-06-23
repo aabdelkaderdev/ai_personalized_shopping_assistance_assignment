@@ -1,0 +1,4 @@
+langchain-core
+langchain-deepseek
+python-dotenv
+pydantic

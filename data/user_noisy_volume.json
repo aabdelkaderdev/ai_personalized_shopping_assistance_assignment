@@ -1,0 +1,165 @@
+{
+  "user_id": "USR_NOISY",
+  "history": [
+    {
+      "product_id": "PRD003",
+      "product": "GripMax Weightlifting Gloves",
+      "category": "fitness",
+      "price": 28.0
+    },
+    {
+      "product_id": "PRD004",
+      "product": "BalancePro Foam Roller",
+      "category": "fitness",
+      "price": 35.0
+    },
+    {
+      "product_id": "PRD006",
+      "product": "VertexPad Wireless Charging Stand",
+      "category": "electronics",
+      "price": 38.0
+    },
+    {
+      "product_id": "PRD008",
+      "product": "AirPulse Smart Scale",
+      "category": "health",
+      "price": 45.0
+    },
+    {
+      "product_id": "PRD009",
+      "product": "SwiftCharge 65W USB-C Hub",
+      "category": "electronics",
+      "price": 55.0
+    },
+    {
+      "product_id": "PRD012",
+      "product": "SprintShield Windproof Jacket",
+      "category": "sportswear",
+      "price": 110.0
+    },
+    {
+      "product_id": "PRD015",
+      "product": "SmartWatch Pulse X2",
+      "category": "wearables",
+      "price": 180.0
+    },
+    {
+      "product_id": "PRD019",
+      "product": "LumenArt LED Desk Lamp",
+      "category": "home-office",
+      "price": 290.0
+    },
+    {
+      "product_id": "PRD021",
+      "product": "ErgoChief Lumbar Support Office Chair",
+      "category": "home-office",
+      "price": 420.0
+    },
+    {
+      "product_id": "PRD023",
+      "product": "BeanCraft Automatic Espresso Machine",
+      "category": "kitchen",
+      "price": 499.0
+    },
+    {
+      "product_id": "PRD031",
+      "product": "BasicTee Classic Cotton T-Shirt",
+      "category": "apparel",
+      "price": 18.0
+    },
+    {
+      "product_id": "PRD034",
+      "product": "TravelGuard Luggage Organizer Set",
+      "category": "travel",
+      "price": 29.0
+    },
+    {
+      "product_id": "PRD036",
+      "product": "BlendPro Smoothie Maker 1200W",
+      "category": "kitchen",
+      "price": 89.0
+    },
+    {
+      "product_id": "PRD038",
+      "product": "PowerBank Ultra 50000mAh",
+      "category": "electronics",
+      "price": 62.0
+    },
+    {
+      "product_id": "PRD040",
+      "product": "NovaLight Portable LED Flashlight",
+      "category": "outdoors",
+      "price": 19.0
+    },
+    {
+      "product_id": "PRD042",
+      "product": "EcoBottle Reusable Bamboo Container",
+      "category": "eco-friendly",
+      "price": 16.0
+    },
+    {
+      "product_id": "PRD049",
+      "product": "CleanGenius Electric Toothbrush",
+      "category": "health",
+      "price": 51.0
+    },
+    {
+      "product_id": "PRD051",
+      "product": "PrecisionShave Safety Razor Set",
+      "category": "personal-care",
+      "price": 23.0
+    },
+    {
+      "product_id": "PRD054",
+      "product": "GrillChef Portable BBQ Grill",
+      "category": "outdoors",
+      "price": 95.0
+    },
+    {
+      "product_id": "PRD060",
+      "product": "VortexSpin Electric Milk Frother",
+      "category": "kitchen",
+      "price": 33.0
+    },
+    {
+      "product_id": "PRD072",
+      "product": "GreenGlow Plant LED Grow Light",
+      "category": "home",
+      "price": 52.0
+    },
+    {
+      "product_id": "PRD078",
+      "product": "TimerMaster Digital Kitchen Scale",
+      "category": "kitchen",
+      "price": 30.0
+    },
+    {
+      "product_id": "PRD085",
+      "product": "ZephyrFan USB Portable Fan Mini",
+      "category": "home",
+      "price": 21.0
+    },
+    {
+      "product_id": "PRD093",
+      "product": "IceBreak Cordless Ice Maker Portable",
+      "category": "kitchen",
+      "price": 145.0
+    },
+    {
+      "product_id": "PRD098",
+      "product": "NaturePure Water Filter Pitcher",
+      "category": "home",
+      "price": 32.0
+    }
+  ],
+  "transactions": [
+    {
+      "transaction_id": "5ae43f295b024e48829bae983558cc87",
+      "product": "LockSafe Portable Password Manager",
+      "category": "electronics",
+      "price": 43.0,
+      "status": "success",
+      "timestamp": "2026-06-23T22:01:04.817501+00:00"
+    }
+  ]
+}

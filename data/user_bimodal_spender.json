@@ -1,0 +1,42 @@
+{
+  "user_id": "USR_BIMODAL",
+  "history": [
+    {
+      "product_id": "PRD046",
+      "product": "SecureGrip Phone Mount Adhesive",
+      "category": "accessories",
+      "price": 14.0
+    },
+    {
+      "product_id": "PRD033",
+      "product": "PocketPro Multi-tool 12-in-1",
+      "category": "tools",
+      "price": 26.0
+    },
+    {
+      "product_id": "PRD067",
+      "product": "StreamPro HDMI 2.1 Cable 6ft",
+      "category": "electronics",
+      "price": 19.0
+    },
+    {
+      "product_id": "PRD027",
+      "product": "StandDesk Pro Electric Sit-Stand Desk",
+      "category": "home-office",
+      "price": 650.0
+    },
+    {
+      "product_id": "PRD028",
+      "product": "SonoWave Surround Sound System 5.1",
+      "category": "electronics",
+      "price": 720.0
+    },
+    {
+      "product_id": "PRD030",
+      "product": "FrostBreeze Inverter Air Conditioner 12K BTU",
+      "category": "home-appliances",
+      "price": 950.0
+    }
+  ],
+  "transactions": []
+}

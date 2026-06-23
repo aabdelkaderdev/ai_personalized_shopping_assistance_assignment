@@ -1,0 +1,18 @@
+{
+  "user_id": "USR_SPARSE",
+  "history": [
+    {
+      "product_id": "PRD002",
+      "product": "CorePulse Jump Rope",
+      "category": "fitness",
+      "price": 25.0
+    },
+    {
+      "product_id": "PRD001",
+      "product": "CoolMesh Athletic Socks 6-Pack",
+      "category": "sportswear",
+      "price": 22.0
+    }
+  ],
+  "transactions": []
+}

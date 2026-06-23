@@ -1,0 +1,42 @@
+{
+  "user_id": "USR_GENERAL",
+  "history": [
+    {
+      "product_id": "PRD025",
+      "product": "SkyDrone Aerial Camera Pro",
+      "category": "electronics",
+      "price": 549.0
+    },
+    {
+      "product_id": "PRD024",
+      "product": "AeroFit Pro Running Shoes",
+      "category": "sportswear",
+      "price": 110.0
+    },
+    {
+      "product_id": "PRD027",
+      "product": "StandDesk Pro Electric Sit-Stand Desk",
+      "category": "home-office",
+      "price": 650.0
+    },
+    {
+      "product_id": "PRD044",
+      "product": "SnapShot Professional Camera Tripod",
+      "category": "photography",
+      "price": 48.0
+    },
+    {
+      "product_id": "PRD070",
+      "product": "SketchMate Precision Drawing Tablet",
+      "category": "electronics",
+      "price": 156.0
+    },
+    {
+      "product_id": "PRD018",
+      "product": "ChefPro Sous Vide Precision Cooker",
+      "category": "kitchen",
+      "price": 260.0
+    }
+  ],
+  "transactions": []
+}

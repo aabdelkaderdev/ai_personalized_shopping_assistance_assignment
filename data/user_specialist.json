@@ -1,0 +1,42 @@
+{
+  "user_id": "USR_SPECIAL",
+  "history": [
+    {
+      "product_id": "PRD011",
+      "product": "NoiseFree ANC Headset",
+      "category": "electronics",
+      "price": 105.0
+    },
+    {
+      "product_id": "PRD014",
+      "product": "ProBass Over-Ear Headphones",
+      "category": "electronics",
+      "price": 140.0
+    },
+    {
+      "product_id": "PRD048",
+      "product": "MusicPro Portable Bluetooth Speaker",
+      "category": "electronics",
+      "price": 67.0
+    },
+    {
+      "product_id": "PRD063",
+      "product": "SoundShield Noise Cancelling Earbuds",
+      "category": "electronics",
+      "price": 92.0
+    },
+    {
+      "product_id": "PRD073",
+      "product": "VoidEars Wireless Gaming Headset",
+      "category": "electronics",
+      "price": 118.0
+    },
+    {
+      "product_id": "PRD096",
+      "product": "SoundGear Speaker Dock Stand Multi-use",
+      "category": "electronics",
+      "price": 85.0
+    }
+  ],
+  "transactions": []
+}
